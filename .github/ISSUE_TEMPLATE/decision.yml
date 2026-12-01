@@ -1,13 +1,15 @@
 name: Decision
-description: A decision to be made. Once accepted, record it in decisions/.
+description: A decision to be made. This issue is the record.
 type: Decision
 body:
   - type: markdown
     attributes:
       value: >
-        Discuss here. Once accepted, record the decision in
-        `decisions/NNNN-<title>.md` and set Decision status to accepted.
-        After creating, set Target date (decide by) in the sidebar.
+        Discuss here. When decided, post a comment starting with
+        `## Decision: Accepted` (or `Rejected`, or `Superseded by <owner>/<repo>#<n>`)
+        with Outcome, Decided by, Date and Consequences, set Decision status to
+        match, then close and lock the issue. Options may be left open to explore
+        in the discussion. After creating, set Target date (decide by) in the sidebar.
   - type: textarea
     id: context
     attributes:
